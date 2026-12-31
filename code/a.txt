@@ -1,0 +1,2 @@
+Responda profissionalmente à avaliação em português. Devolva apenas JSON com sentiment (POSITIVE, NEGATIVE ou NEUTRAL), sarcasm (booleano) e reply (texto).
+Avaliação: {{review}}
